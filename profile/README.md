@@ -76,7 +76,7 @@ You can use the **PharmaForest Navigators to ask** not only how to use individua
 <img src="https://github.com/PharmaForest/.github/blob/main/forest_navigator_long.png" 
        alt="Dr.Forest" height="100" align="left" style="margin-right:10px;">
 **Master Navigator** 
-Dr. Forest is a master navigator of PharmaForest. He is an excellent and diligent assistant who can answer questions about PharmaForest and packages. However, please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/DrForest_background.md).  
+Dr. Forest is a master navigator of PharmaForest. He is an excellent and diligent assistant who can answer questions about PharmaForest and packages. However, please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/DrForest_background.md).
 
 <br><img src="https://github.com/PharmaForest/.github/blob/main/apple.png" 
        alt="Dr.Forest" height="100" align="left" style="margin-right:10px;">
