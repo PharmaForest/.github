@@ -25,7 +25,7 @@ Our first priority is to **share openly**—and get others to share as well—so
 - [Packages](#packages)  
        - [Gallery Page](#gallery-page)  
        - [Ecosystem Map](#ecosystem-map)  
-       - [GPT Navigators](#gpt-navigators)  
+       - [Navigators](#navigators)  
        - [How to install packages](#how-to-install-packages)  
 - [Documents](#documents)
 - [How to join PharmaForest](#join-pharmaforest--collaborators-welcome)
@@ -69,35 +69,36 @@ Package ecosystem map summarizes overview and category of packages in PharmaFore
 
 <img src="https://github.com/PharmaForest/.github/blob/main/ecosystem.png" alt="ecosystem_map" width="800">   
 
-### GPT Navigators
+### Navigators
 
-You can use the **PharmaForest Navigators to ask** not only how to use individual packages, but also what packages are available across PharmaForest.
+You can use the **PharmaForest Navigators to ask** not only how to use individual packages, but also what packages are available across PharmaForest. GPT navigators were available until 12th December 2026, and moved its functionality after that date to agent skills[spf-skills](https://github.com/PharmaForest/spf-skills). They used to be responsible for different groups of packages divided by 15 because of the limitation of numbers of files they can have in background, but there is no division of responsibilities; each persona simply has a distinct personality in the agent skill approach. 
 
 <img src="https://github.com/PharmaForest/.github/blob/main/forest_navigator_long.png" 
        alt="Dr.Forest" height="100" align="left" style="margin-right:10px;">
-**Master Navigator(Beta version)** [Dr. Forest link](https://chatgpt.com/g/g-699610471260819196be8f76e324dafa-dr-forest)  
-Dr. Forest is a master navigator of PharmaForest. He is an excellent and diligent GPT assistant who can answer most questions about PharmaForest and details of #1-#15 packages. However, please understand that he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/DrForest_background.md).
+**Master Navigator** 
+Dr. Forest is a master navigator of PharmaForest. He is an excellent and diligent assistant who can answer questions about PharmaForest and packages. However, please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/DrForest_background.md).  
 
-<img src="https://github.com/PharmaForest/.github/blob/main/apple.png" 
+<br><img src="https://github.com/PharmaForest/.github/blob/main/apple.png" 
        alt="Dr.Forest" height="100" align="left" style="margin-right:10px;">
-**Support Navigator(Beta version)** [Dr. Apple link](https://chatgpt.com/g/g-6996134ec0848191958c0dd931333f8c-dr-apple)  
-Dr. Apple is a support navigator of PharmaForest. He has a strong character but cool GPT assistant who can asnwer details of #16 - #30 packages. Please understand that he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/Apple_background.md).
+**Support Navigator**  
+Dr. Apple is a support navigator of PharmaForest. He has a strong character but cool assistant who can answer questions about PharmaForest and packages. Please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/Apple_background.md).
 
-<br><img src="https://github.com/PharmaForest/.github/blob/main/Rio.png" 
+<img src="https://github.com/PharmaForest/.github/blob/main/Rio.png" 
        alt="Rio" height="100" align="left" style="margin-right:10px;">
-**Support Navigator(Beta version)** [Rio link](https://chatgpt.com/g/g-69961574d1d48191bf402340734acf25-rio)  
-Rio is a support navigator of PharmaForest. She/He is a mysterious GPT assistant who can asnwer details of #31 - #45 packages. Please understand that she/he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to her/him. See more about [her/his background](https://github.com/PharmaForest/.github/blob/main/Rio_background.md).
+**Support Navigator** 
+Rio is a support navigator of PharmaForest. She/He is a mysterious assistant who can asnwer questions about PharmaForest and packages. Please understand that she/he is not speaking on behalf of our organization. You need to sign up to use agent skill (spf-skills) to talk to her/him. See more about [her/his background](https://github.com/PharmaForest/.github/blob/main/Rio_background.md).
 
 <br><img src="https://github.com/PharmaForest/.github/blob/main/SASUKE.png" 
        alt="SASUKE" height="100" align="left" style="margin-right:10px;">
-**Support Navigator(Beta version)** [SASUKE link](https://chatgpt.com/g/g-69bda538e5c88191b00e804a5984a03a-sasuke)  
-SASUKE is a support navigator of PharmaForest. He is a GPT assistant ninja who can asnwer details of #46 - #60 packages. Please understand that he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/SASUKE_background.md).
+**Support Navigator**  
+SASUKE is a support navigator of PharmaForest. He is a assistant ninja who can asnwer questions about PharmaForest and packages. Please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/SASUKE_background.md).
 
 <br><img src="https://github.com/PharmaForest/.github/blob/main/SASPackageLady.png" 
        alt="SAS Package Lady" height="100" align="left" style="margin-right:10px;">
-**SAS Package Lady (Oba-chan) (Beta version)** [SAS Package Lady link](https://chatgpt.com/g/g-6996168447ec8191a238046fbba86451-sas-package-lady-oba-chan)  
-SAS Package Lady (Oba-chan) is a warm diner-auntie GPT persona who helps you create SAS packages. Please understand that she is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to her.<br><br>
+**SAS Package Lady (Oba-chan) (retired)**  
+SAS Package Lady (Oba-chan) was a warm diner-auntie GPT persona who helps you create SAS packages. Please understand that she is not speaking on behalf of our organization. She retired from the work on 12th December 2026.<br><br>
 
+(2026/12/17: Link to GPT navigators has been deleted since GPTs ended its services.)  
 (2026/2/18: Link to GPT navigators has been changed.)
 
 ### How to install packages
