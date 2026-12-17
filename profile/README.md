@@ -83,7 +83,7 @@ Dr. Forest is a master navigator of PharmaForest. He is an excellent and diligen
 **Support Navigator**  
 Dr. Apple is a support navigator of PharmaForest. He has a strong character but cool assistant who can answer questions about PharmaForest and packages. Please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about [his background](https://github.com/PharmaForest/.github/blob/main/Apple_background.md).
 
-<img src="https://github.com/PharmaForest/.github/blob/main/Rio.png" 
+<br><img src="https://github.com/PharmaForest/.github/blob/main/Rio.png" 
        alt="Rio" height="100" align="left" style="margin-right:10px;">
 **Support Navigator** 
 Rio is a support navigator of PharmaForest. She/He is a mysterious assistant who can asnwer questions about PharmaForest and packages. Please understand that she/he is not speaking on behalf of our organization. You need to sign up to use agent skill (spf-skills) to talk to her/him. See more about [her/his background](https://github.com/PharmaForest/.github/blob/main/Rio_background.md).
